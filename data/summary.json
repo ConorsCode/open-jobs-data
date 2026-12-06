@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-05T14:58:29.124Z",
-  "total": 34013,
+  "generatedAt": "2026-12-06T14:57:50.357Z",
+  "total": 34340,
   "byPlatform": {
-    "greenhouse": 25034,
+    "greenhouse": 25019,
     "lever": 1553,
-    "ashby": 4871,
-    "smartrecruiters": 1883,
+    "ashby": 4869,
+    "smartrecruiters": 1884,
     "workable": 66,
     "recruitee": 63,
     "personio": 31,
     "bamboohr": 12,
-    "workday": 500
+    "workday": 843
   },
   "byCompany": {
     "Stripe": 750,
     "Airbnb": 191,
     "Coinbase": 259,
-    "Robinhood": 182,
+    "Robinhood": 179,
     "Figma": 132,
     "Discord": 32,
     "Asana": 111,
     "Pinterest": 145,
     "Reddit": 171,
-    "Cloudflare": 539,
-    "Affirm": 225,
+    "Cloudflare": 540,
+    "Affirm": 226,
     "Instacart": 104,
     "Datadog": 392,
     "GitLab": 231,
     "Dropbox": 78,
     "Twitch": 53,
-    "Anthropic": 668,
-    "Databricks": 847,
-    "Samsara": 297,
-    "Brex": 262,
+    "Anthropic": 667,
+    "Databricks": 846,
+    "Samsara": 292,
+    "Brex": 260,
     "Flexport": 214,
     "Squarespace": 21,
     "Doximity": 13,
     "Lyft": 147,
     "Roblox": 257,
-    "Okta": 360,
-    "Elastic": 364,
+    "Okta": 358,
+    "Elastic": 366,
     "MongoDB": 432,
-    "Twilio": 102,
+    "Twilio": 103,
     "Zscaler": 368,
-    "Peloton": 48,
+    "Peloton": 46,
     "Carta": 81,
     "Checkr": 36,
     "Duolingo": 58,
     "Faire": 73,
-    "Mixpanel": 36,
+    "Mixpanel": 35,
     "Remote": 2,
     "Scale AI": 160,
     "Vercel": 81,
@@ -57,7 +57,7 @@
     "PagerDuty": 51,
     "Gusto": 84,
     "Chime": 77,
-    "Toast": 293,
+    "Toast": 294,
     "LaunchDarkly": 36,
     "Justworks": 95,
     "Smartsheet": 85,
@@ -82,7 +82,7 @@
     "PlanetScale": 6,
     "Together AI": 82,
     "Glean": 116,
-    "Intercom": 127,
+    "Intercom": 130,
     "Typeform": 6,
     "StockX": 19,
     "Kickstarter": 5,
@@ -92,15 +92,15 @@
     "Bitwarden": 35,
     "Wiz": 96,
     "Tailscale": 90,
-    "JFrog": 85,
+    "JFrog": 87,
     "Chainguard": 102,
-    "Oura": 98,
-    "Maven Clinic": 32,
+    "Oura": 97,
+    "Maven Clinic": 33,
     "Recursion Pharmaceuticals": 18,
     "Verkada": 341,
     "Rubrik": 230,
     "SambaNova Systems": 96,
-    "CoreWeave": 332,
+    "CoreWeave": 331,
     "Nuro": 99,
     "Rocket Lab": 544,
     "Varda Space": 116,
@@ -131,17 +131,17 @@
     "Karat": 11,
     "ZipRecruiter": 49,
     "Upwork": 4,
-    "DoorDash": 401,
+    "DoorDash": 402,
     "Netskope": 130,
     "Orca Security": 13,
     "Huntress": 49,
     "Axonius": 19,
-    "Cato Networks": 121,
+    "Cato Networks": 120,
     "KnowBe": 59,
     "Recorded Future": 59,
     "Censys": 20,
     "BigID": 13,
-    "OneTrust": 97,
+    "OneTrust": 96,
     "Osano": 14,
     "Starburst": 34,
     "Imply": 2,
@@ -149,7 +149,7 @@
     "Snorkel AI": 42,
     "Domino Data Lab": 15,
     "Arize AI": 18,
-    "New Relic": 42,
+    "New Relic": 41,
     "Sumo Logic": 28,
     "Globalization Partners": 53,
     "Epic Games": 119,
@@ -166,14 +166,14 @@
     "Homelight": 5,
     "Orchard": 40,
     "Knock": 3,
-    "Human Interest": 51,
+    "Human Interest": 49,
     "Vestwell": 35,
     "Alpaca": 73,
     "Cleo": 12,
     "Earnin": 27,
     "Ginkgo Bioworks": 16,
     "Freenome": 25,
-    "Natera": 224,
+    "Natera": 223,
     "Truveta": 34,
     "Flatiron Health": 25,
     "Calico Labs": 31,
@@ -190,7 +190,7 @@
     "Tempo Fit": 6,
     "Future Fit": 9,
     "Gympass": 75,
-    "Coursera": 34,
+    "Coursera": 33,
     "Udacity": 13,
     "Khan Academy": 6,
     "Springboard": 8,
@@ -203,8 +203,8 @@
     "Relativity": 412,
     "Everlaw": 40,
     "Alloy": 32,
-    "Forter": 22,
-    "Riskified": 47,
+    "Forter": 21,
+    "Riskified": 48,
     "Feedzai": 12,
     "ComplyAdvantage": 22,
     "Nova Credit": 6,
@@ -217,7 +217,7 @@
     "Invisible Technologies": 19,
     "Turing": 31,
     "Wrike": 65,
-    "Qualtrics": 197,
+    "Qualtrics": 196,
     "Backblaze": 32,
     "Wasabi Technologies": 6,
     "MinIO": 47,
@@ -231,8 +231,8 @@
     "Luno": 9,
     "Bitpanda": 26,
     "Binance": 222,
-    "OKX": 402,
-    "Bybit": 158,
+    "OKX": 400,
+    "Bybit": 159,
     "Vectara": 5,
     "AssemblyAI": 17,
     "Speechmatics": 8,
@@ -273,7 +273,7 @@
     "Abridge": 35,
     "Sardine": 39,
     "Decagon": 90,
-    "Harvey": 367,
+    "Harvey": 366,
     "Sierra": 203,
     "Speak": 31,
     "Crusoe": 296,
@@ -282,12 +282,12 @@
     "ElevenLabs": 95,
     "Baseten": 113,
     "Braintrust": 37,
-    "Lovable": 75,
+    "Lovable": 72,
     "Bland": 17,
     "PostHog": 10,
     "Warp": 17,
     "Rho": 49,
-    "Mercor": 102,
+    "Mercor": 103,
     "Persona": 9,
     "Anrok": 13,
     "LangChain": 103,
@@ -302,12 +302,12 @@
     "Aurora Solar": 2,
     "Resend": 8,
     "Trigger.dev": 5,
-    "Rula": 34,
+    "Rula": 35,
     "Skydio": 186,
     "Saronic": 324,
     "Whoop": 106,
     "Superpower": 29,
-    "Eight Sleep": 31,
+    "Eight Sleep": 30,
     "Attio": 23,
     "Gamma": 21,
     "Zapier": 6,
@@ -320,11 +320,11 @@
     "Krea AI": 14,
     "Zilch": 17,
     "Griffin": 7,
-    "Snowflake": 398,
+    "Snowflake": 399,
     "Preply": 125,
     "Equinox": 500,
     "The Wonderful Company": 213,
-    "Version 1": 170,
+    "Version 1": 171,
     "Bosch Group": 500,
     "Delivery Hero": 500,
     "Hugging Face": 9,
@@ -341,27 +341,35 @@
     "ottonova": 10,
     "Fly.io": 9,
     "Bitcoin.com": 3,
-    "Salesforce": 500
+    "Salesforce": 500,
+    "Vanguard": 337,
+    "Autodesk": 6
   },
   "companiesAttempted": 378,
-  "companiesOk": 345,
-  "companiesFailed": 33,
-  "elapsedMs": 48836,
-  "newSinceLastSnapshot": 804,
-  "previousSnapshotAt": "2026-12-04T06:39:13.891Z",
+  "companiesOk": 347,
+  "companiesFailed": 31,
+  "elapsedMs": 60805,
+  "newSinceLastSnapshot": 44,
+  "previousSnapshotAt": "2026-12-05T14:58:29.124Z",
   "newSinceLastSnapshotFirstRun": false,
   "perCompanyStatus": [
     {
       "company": "Robinhood",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 182
+      "jobs": 179
     },
     {
       "company": "Airbnb",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 191
+    },
+    {
+      "company": "Figma",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 132
     },
     {
       "company": "Coinbase",
@@ -376,28 +384,10 @@
       "jobs": 750
     },
     {
-      "company": "Figma",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 132
-    },
-    {
-      "company": "Discord",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 32
-    },
-    {
       "company": "Asana",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 111
-    },
-    {
-      "company": "Pinterest",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 145
     },
     {
       "company": "Reddit",
@@ -406,10 +396,28 @@
       "jobs": 171
     },
     {
+      "company": "Pinterest",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 145
+    },
+    {
       "company": "Cloudflare",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 539
+      "jobs": 540
+    },
+    {
+      "company": "Discord",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 32
+    },
+    {
+      "company": "Affirm",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 226
     },
     {
       "company": "Instacart",
@@ -418,16 +426,10 @@
       "jobs": 104
     },
     {
-      "company": "Affirm",
+      "company": "Dropbox",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 225
-    },
-    {
-      "company": "Datadog",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 392
+      "jobs": 78
     },
     {
       "company": "GitLab",
@@ -436,10 +438,16 @@
       "jobs": 231
     },
     {
-      "company": "Dropbox",
+      "company": "Datadog",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 78
+      "jobs": 392
+    },
+    {
+      "company": "Databricks",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 846
     },
     {
       "company": "Twitch",
@@ -451,25 +459,19 @@
       "company": "Anthropic",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 668
-    },
-    {
-      "company": "Brex",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 262
+      "jobs": 667
     },
     {
       "company": "Samsara",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 297
+      "jobs": 292
     },
     {
-      "company": "Databricks",
+      "company": "Brex",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 847
+      "jobs": 260
     },
     {
       "company": "Flexport",
@@ -502,34 +504,34 @@
       "jobs": 257
     },
     {
+      "company": "Elastic",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 366
+    },
+    {
       "company": "Okta",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 360
+      "jobs": 358
     },
     {
       "company": "Twilio",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 102
-    },
-    {
-      "company": "Elastic",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 364
-    },
-    {
-      "company": "Zscaler",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 368
+      "jobs": 103
     },
     {
       "company": "MongoDB",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 432
+    },
+    {
+      "company": "Zscaler",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 368
     },
     {
       "company": "Udemy",
@@ -541,7 +543,7 @@
       "company": "Peloton",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 48
+      "jobs": 46
     },
     {
       "company": "Carta",
@@ -571,7 +573,7 @@
       "company": "Mixpanel",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 36
+      "jobs": 35
     },
     {
       "company": "Remote",
@@ -637,7 +639,7 @@
       "company": "Toast",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 293
+      "jobs": 294
     },
     {
       "company": "LaunchDarkly",
@@ -652,16 +654,16 @@
       "jobs": 0
     },
     {
-      "company": "Smartsheet",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 85
-    },
-    {
       "company": "Justworks",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 95
+    },
+    {
+      "company": "Smartsheet",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 85
     },
     {
       "company": "Nextdoor",
@@ -682,16 +684,16 @@
       "jobs": 58
     },
     {
-      "company": "GoCardless",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 21
-    },
-    {
       "company": "N",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 27
+    },
+    {
+      "company": "GoCardless",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 21
     },
     {
       "company": "Monzo",
@@ -772,10 +774,10 @@
       "jobs": 50
     },
     {
-      "company": "Netlify",
+      "company": "CircleCI",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 5
+      "jobs": 14
     },
     {
       "company": "PlanetScale",
@@ -790,10 +792,10 @@
       "jobs": 0
     },
     {
-      "company": "CircleCI",
+      "company": "Netlify",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 14
+      "jobs": 5
     },
     {
       "company": "Together AI",
@@ -811,19 +813,19 @@
       "company": "Intercom",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 127
-    },
-    {
-      "company": "StockX",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 19
+      "jobs": 130
     },
     {
       "company": "Typeform",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 6
+    },
+    {
+      "company": "StockX",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 19
     },
     {
       "company": "Cameo",
@@ -877,7 +879,7 @@
       "company": "JFrog",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 85
+      "jobs": 87
     },
     {
       "company": "Chainguard",
@@ -889,13 +891,13 @@
       "company": "Oura",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 98
+      "jobs": 97
     },
     {
       "company": "Maven Clinic",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 32
+      "jobs": 33
     },
     {
       "company": "Recursion Pharmaceuticals",
@@ -931,7 +933,7 @@
       "company": "CoreWeave",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 332
+      "jobs": 331
     },
     {
       "company": "Rocket Lab",
@@ -964,12 +966,6 @@
       "jobs": 6
     },
     {
-      "company": "Carvana",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 1504
-    },
-    {
       "company": "Lithic",
       "platform": "greenhouse",
       "status": "ok",
@@ -982,10 +978,10 @@
       "jobs": 233
     },
     {
-      "company": "Prisma",
+      "company": "Carvana",
       "platform": "greenhouse",
-      "status": "not-found",
-      "jobs": 0
+      "status": "ok",
+      "jobs": 1504
     },
     {
       "company": "Descope",
@@ -1004,6 +1000,12 @@
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 17
+    },
+    {
+      "company": "Prisma",
+      "platform": "greenhouse",
+      "status": "not-found",
+      "jobs": 0
     },
     {
       "company": "Pendo",
@@ -1048,10 +1050,10 @@
       "jobs": 9
     },
     {
-      "company": "project",
+      "company": "Bringg",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 13
+      "jobs": 2
     },
     {
       "company": "Remote.com",
@@ -1060,22 +1062,16 @@
       "jobs": 0
     },
     {
-      "company": "Bringg",
+      "company": "project",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 2
+      "jobs": 13
     },
     {
       "company": "Lattice",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 6
-    },
-    {
-      "company": "Culture Amp",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 22
     },
     {
       "company": "Greenhouse Software",
@@ -1102,16 +1098,10 @@
       "jobs": 31
     },
     {
-      "company": "Karat",
+      "company": "Culture Amp",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 11
-    },
-    {
-      "company": "ZipRecruiter",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 49
+      "jobs": 22
     },
     {
       "company": "Upwork",
@@ -1120,16 +1110,28 @@
       "jobs": 4
     },
     {
+      "company": "ZipRecruiter",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 49
+    },
+    {
+      "company": "DoorDash",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 402
+    },
+    {
       "company": "Netskope",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 130
     },
     {
-      "company": "DoorDash",
+      "company": "Karat",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 401
+      "jobs": 11
     },
     {
       "company": "Orca Security",
@@ -1138,28 +1140,28 @@
       "jobs": 13
     },
     {
-      "company": "Abnormal Security",
-      "platform": "greenhouse",
-      "status": "not-found",
-      "jobs": 0
-    },
-    {
       "company": "Huntress",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 49
     },
     {
-      "company": "Cato Networks",
+      "company": "Abnormal Security",
       "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 121
+      "status": "not-found",
+      "jobs": 0
     },
     {
       "company": "Axonius",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 19
+    },
+    {
+      "company": "Cato Networks",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 120
     },
     {
       "company": "KnowBe",
@@ -1186,12 +1188,6 @@
       "jobs": 13
     },
     {
-      "company": "OneTrust",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 97
-    },
-    {
       "company": "Osano",
       "platform": "greenhouse",
       "status": "ok",
@@ -1210,22 +1206,28 @@
       "jobs": 34
     },
     {
+      "company": "Imply",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 2
+    },
+    {
       "company": "Labelbox",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 14
     },
     {
+      "company": "OneTrust",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 96
+    },
+    {
       "company": "Snorkel AI",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 42
-    },
-    {
-      "company": "Imply",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 2
     },
     {
       "company": "Domino Data Lab",
@@ -1243,19 +1245,19 @@
       "company": "New Relic",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 42
-    },
-    {
-      "company": "Globalization Partners",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 53
+      "jobs": 41
     },
     {
       "company": "Sumo Logic",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 28
+    },
+    {
+      "company": "Globalization Partners",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 53
     },
     {
       "company": "Epic Games",
@@ -1270,6 +1272,12 @@
       "jobs": 193
     },
     {
+      "company": "Gemini",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 9
+    },
+    {
       "company": "Scopely",
       "platform": "greenhouse",
       "status": "ok",
@@ -1280,12 +1288,6 @@
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 36
-    },
-    {
-      "company": "Gemini",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 9
     },
     {
       "company": "BitGo",
@@ -1300,16 +1302,16 @@
       "jobs": 10
     },
     {
-      "company": "Figure Technologies",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 29
-    },
-    {
       "company": "Current",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 4
+    },
+    {
+      "company": "Figure Technologies",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 29
     },
     {
       "company": "Public.com",
@@ -1330,16 +1332,10 @@
       "jobs": 5
     },
     {
-      "company": "Orchard",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 40
-    },
-    {
       "company": "Human Interest",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 51
+      "jobs": 49
     },
     {
       "company": "Knock",
@@ -1348,16 +1344,22 @@
       "jobs": 3
     },
     {
+      "company": "Alpaca",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 73
+    },
+    {
       "company": "Vestwell",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 35
     },
     {
-      "company": "Alpaca",
+      "company": "Orchard",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 73
+      "jobs": 40
     },
     {
       "company": "Cleo",
@@ -1387,7 +1389,13 @@
       "company": "Natera",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 224
+      "jobs": 223
+    },
+    {
+      "company": "Flatiron Health",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 25
     },
     {
       "company": "Truveta",
@@ -1400,12 +1408,6 @@
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 31
-    },
-    {
-      "company": "Flatiron Health",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 25
     },
     {
       "company": "Beam Therapeutics",
@@ -1426,16 +1428,16 @@
       "jobs": 29
     },
     {
-      "company": "Parsley Health",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 6
-    },
-    {
       "company": "One Medical",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 328
+    },
+    {
+      "company": "Parsley Health",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 6
     },
     {
       "company": "Calm",
@@ -1507,7 +1509,7 @@
       "company": "Coursera",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 34
+      "jobs": 33
     },
     {
       "company": "Udacity",
@@ -1522,15 +1524,15 @@
       "jobs": 6
     },
     {
-      "company": "MasterClass",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 0
-    },
-    {
       "company": "Outschool",
       "platform": "greenhouse",
       "status": "not-found",
+      "jobs": 0
+    },
+    {
+      "company": "MasterClass",
+      "platform": "greenhouse",
+      "status": "ok",
       "jobs": 0
     },
     {
@@ -1544,12 +1546,6 @@
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 8
-    },
-    {
-      "company": "IXL Learning",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 108
     },
     {
       "company": "GoGuardian",
@@ -1570,16 +1566,16 @@
       "jobs": 4
     },
     {
+      "company": "IXL Learning",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 108
+    },
+    {
       "company": "Stability AI",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 5
-    },
-    {
-      "company": "Black Forest Labs",
-      "platform": "greenhouse",
-      "status": "not-found",
-      "jobs": 0
     },
     {
       "company": "Relativity",
@@ -1600,10 +1596,22 @@
       "jobs": 32
     },
     {
+      "company": "Black Forest Labs",
+      "platform": "greenhouse",
+      "status": "not-found",
+      "jobs": 0
+    },
+    {
+      "company": "Forter",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 21
+    },
+    {
       "company": "Riskified",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 47
+      "jobs": 48
     },
     {
       "company": "Feedzai",
@@ -1613,12 +1621,6 @@
     },
     {
       "company": "ComplyAdvantage",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 22
-    },
-    {
-      "company": "Forter",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 22
@@ -1702,16 +1704,16 @@
       "jobs": 0
     },
     {
+      "company": "Qualtrics",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 196
+    },
+    {
       "company": "Backblaze",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 32
-    },
-    {
-      "company": "Qualtrics",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 197
     },
     {
       "company": "Wasabi Technologies",
@@ -1732,6 +1734,12 @@
       "jobs": 1
     },
     {
+      "company": "Prismatic",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 1
+    },
+    {
       "company": "Workato",
       "platform": "greenhouse",
       "status": "ok",
@@ -1742,18 +1750,6 @@
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 11
-    },
-    {
-      "company": "Prismatic",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 1
-    },
-    {
-      "company": "Appian",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 155
     },
     {
       "company": "Mercury",
@@ -1772,6 +1768,12 @@
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 202
+    },
+    {
+      "company": "Appian",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 155
     },
     {
       "company": "Luno",
@@ -1795,13 +1797,13 @@
       "company": "OKX",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 402
+      "jobs": 400
     },
     {
       "company": "Bybit",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 158
+      "jobs": 159
     },
     {
       "company": "Vectara",
@@ -1876,28 +1878,16 @@
       "jobs": 14
     },
     {
-      "company": "OfferUp",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 6
-    },
-    {
       "company": "Mercari",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 0
     },
     {
-      "company": "Grailed",
+      "company": "OfferUp",
       "platform": "greenhouse",
       "status": "ok",
-      "jobs": 0
-    },
-    {
-      "company": "HelloFresh",
-      "platform": "greenhouse",
-      "status": "ok",
-      "jobs": 356
+      "jobs": 6
     },
     {
       "company": "StitchFix",
@@ -1906,10 +1896,22 @@
       "jobs": 13
     },
     {
+      "company": "Grailed",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 0
+    },
+    {
       "company": "Home Chef",
       "platform": "greenhouse",
       "status": "ok",
       "jobs": 40
+    },
+    {
+      "company": "HelloFresh",
+      "platform": "greenhouse",
+      "status": "ok",
+      "jobs": 356
     },
     {
       "company": "Thrive Market",
@@ -1930,28 +1932,22 @@
       "jobs": 15
     },
     {
-      "company": "Tala",
-      "platform": "lever",
-      "status": "ok",
-      "jobs": 11
-    },
-    {
       "company": "Ro",
       "platform": "lever",
       "status": "ok",
       "jobs": 56
     },
     {
-      "company": "Wattpad",
+      "company": "Tala",
       "platform": "lever",
       "status": "ok",
-      "jobs": 17
+      "jobs": 11
     },
     {
-      "company": "BrightEdge",
+      "company": "Palantir",
       "platform": "lever",
       "status": "ok",
-      "jobs": 18
+      "jobs": 302
     },
     {
       "company": "Aircall",
@@ -1960,16 +1956,10 @@
       "jobs": 0
     },
     {
-      "company": "Outreach",
+      "company": "BrightEdge",
       "platform": "lever",
       "status": "ok",
       "jobs": 18
-    },
-    {
-      "company": "Highspot",
-      "platform": "lever",
-      "status": "ok",
-      "jobs": 0
     },
     {
       "company": "Veeva Systems",
@@ -1978,10 +1968,22 @@
       "jobs": 884
     },
     {
+      "company": "Outreach",
+      "platform": "lever",
+      "status": "ok",
+      "jobs": 18
+    },
+    {
       "company": "Zoox",
       "platform": "lever",
       "status": "ok",
       "jobs": 247
+    },
+    {
+      "company": "Highspot",
+      "platform": "lever",
+      "status": "ok",
+      "jobs": 0
     },
     {
       "company": "Kapwing",
@@ -1990,16 +1992,16 @@
       "jobs": 0
     },
     {
-      "company": "Ramp",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 185
-    },
-    {
       "company": "Linear",
       "platform": "ashby",
       "status": "ok",
       "jobs": 30
+    },
+    {
+      "company": "Ramp",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 185
     },
     {
       "company": "Watershed",
@@ -2008,16 +2010,16 @@
       "jobs": 44
     },
     {
-      "company": "Substack",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 21
-    },
-    {
       "company": "OpenAI",
       "platform": "ashby",
       "status": "ok",
       "jobs": 884
+    },
+    {
+      "company": "Substack",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 21
     },
     {
       "company": "Notion",
@@ -2044,22 +2046,28 @@
       "jobs": 0
     },
     {
-      "company": "Modal",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 54
-    },
-    {
       "company": "Replit",
       "platform": "ashby",
       "status": "ok",
       "jobs": 38
     },
     {
+      "company": "Modal",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 54
+    },
+    {
       "company": "Levels",
       "platform": "ashby",
       "status": "not-found",
       "jobs": 0
+    },
+    {
+      "company": "Wattpad",
+      "platform": "lever",
+      "status": "ok",
+      "jobs": 17
     },
     {
       "company": "Middesk",
@@ -2092,16 +2100,10 @@
       "jobs": 90
     },
     {
-      "company": "Sierra",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 203
-    },
-    {
       "company": "Harvey",
       "platform": "ashby",
       "status": "ok",
-      "jobs": 367
+      "jobs": 366
     },
     {
       "company": "Speak",
@@ -2110,16 +2112,22 @@
       "jobs": 31
     },
     {
-      "company": "Crusoe",
+      "company": "Sierra",
       "platform": "ashby",
       "status": "ok",
-      "jobs": 296
+      "jobs": 203
     },
     {
       "company": "Rilla",
       "platform": "ashby",
       "status": "ok",
       "jobs": 25
+    },
+    {
+      "company": "Crusoe",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 296
     },
     {
       "company": "Suno",
@@ -2134,22 +2142,22 @@
       "jobs": 95
     },
     {
-      "company": "Braintrust",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 37
-    },
-    {
       "company": "Baseten",
       "platform": "ashby",
       "status": "ok",
       "jobs": 113
     },
     {
+      "company": "Braintrust",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 37
+    },
+    {
       "company": "Lovable",
       "platform": "ashby",
       "status": "ok",
-      "jobs": 75
+      "jobs": 72
     },
     {
       "company": "Bland",
@@ -2176,16 +2184,16 @@
       "jobs": 49
     },
     {
-      "company": "Mercor",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 102
-    },
-    {
       "company": "Persona",
       "platform": "ashby",
       "status": "ok",
       "jobs": 9
+    },
+    {
+      "company": "Mercor",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 103
     },
     {
       "company": "Anrok",
@@ -2206,12 +2214,6 @@
       "jobs": 0
     },
     {
-      "company": "Vellum",
-      "platform": "ashby",
-      "status": "not-found",
-      "jobs": 0
-    },
-    {
       "company": "LangChain",
       "platform": "ashby",
       "status": "ok",
@@ -2222,6 +2224,12 @@
       "platform": "ashby",
       "status": "ok",
       "jobs": 9
+    },
+    {
+      "company": "Vellum",
+      "platform": "ashby",
+      "status": "not-found",
+      "jobs": 0
     },
     {
       "company": "Weaviate",
@@ -2260,10 +2268,10 @@
       "jobs": 3
     },
     {
-      "company": "Secureframe",
+      "company": "Cedar",
       "platform": "ashby",
-      "status": "ok",
-      "jobs": 9
+      "status": "not-found",
+      "jobs": 0
     },
     {
       "company": "Headway",
@@ -2272,16 +2280,16 @@
       "jobs": 80
     },
     {
-      "company": "Cedar",
-      "platform": "ashby",
-      "status": "not-found",
-      "jobs": 0
-    },
-    {
       "company": "Aurora Solar",
       "platform": "ashby",
       "status": "ok",
       "jobs": 2
+    },
+    {
+      "company": "Secureframe",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 9
     },
     {
       "company": "Resend",
@@ -2299,19 +2307,19 @@
       "company": "Rula",
       "platform": "ashby",
       "status": "ok",
-      "jobs": 34
-    },
-    {
-      "company": "Skydio",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 186
+      "jobs": 35
     },
     {
       "company": "Whoop",
       "platform": "ashby",
       "status": "ok",
       "jobs": 106
+    },
+    {
+      "company": "Skydio",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 186
     },
     {
       "company": "Saronic",
@@ -2329,7 +2337,7 @@
       "company": "Eight Sleep",
       "platform": "ashby",
       "status": "ok",
-      "jobs": 31
+      "jobs": 30
     },
     {
       "company": "Attio",
@@ -2404,16 +2412,16 @@
       "jobs": 7
     },
     {
+      "company": "Snowflake",
+      "platform": "ashby",
+      "status": "ok",
+      "jobs": 399
+    },
+    {
       "company": "Preply",
       "platform": "ashby",
       "status": "ok",
       "jobs": 125
-    },
-    {
-      "company": "Snowflake",
-      "platform": "ashby",
-      "status": "ok",
-      "jobs": 398
     },
     {
       "company": "Visa",
@@ -2425,7 +2433,7 @@
       "company": "Version 1",
       "platform": "smartrecruiters",
       "status": "ok",
-      "jobs": 170
+      "jobs": 171
     },
     {
       "company": "The Wonderful Company",
@@ -2446,12 +2454,6 @@
       "jobs": 46
     },
     {
-      "company": "Equinox",
-      "platform": "smartrecruiters",
-      "status": "ok",
-      "jobs": 500
-    },
-    {
       "company": "I-Tech People",
       "platform": "workable",
       "status": "ok",
@@ -2464,7 +2466,13 @@
       "jobs": 0
     },
     {
-      "company": "Bosch Group",
+      "company": "Helloprint",
+      "platform": "recruitee",
+      "status": "ok",
+      "jobs": 9
+    },
+    {
+      "company": "Equinox",
       "platform": "smartrecruiters",
       "status": "ok",
       "jobs": 500
@@ -2476,22 +2484,16 @@
       "jobs": 9
     },
     {
-      "company": "Helloprint",
-      "platform": "recruitee",
-      "status": "ok",
-      "jobs": 9
-    },
-    {
       "company": "Delivery Hero",
       "platform": "smartrecruiters",
       "status": "ok",
       "jobs": 500
     },
     {
-      "company": "Trusted Shops",
-      "platform": "recruitee",
+      "company": "Bosch Group",
+      "platform": "smartrecruiters",
       "status": "ok",
-      "jobs": 10
+      "jobs": 500
     },
     {
       "company": "bunq",
@@ -2506,22 +2508,22 @@
       "jobs": 19
     },
     {
-      "company": "Clark",
-      "platform": "personio",
-      "status": "ok",
-      "jobs": 4
-    },
-    {
       "company": "Personio",
       "platform": "personio",
       "status": "ok",
       "jobs": 13
     },
     {
-      "company": "Ratepay",
+      "company": "Clark",
       "platform": "personio",
-      "status": "not-found",
-      "jobs": 0
+      "status": "ok",
+      "jobs": 4
+    },
+    {
+      "company": "Trusted Shops",
+      "platform": "recruitee",
+      "status": "ok",
+      "jobs": 10
     },
     {
       "company": "ottonova",
@@ -2530,10 +2532,10 @@
       "jobs": 10
     },
     {
-      "company": "orderbird",
+      "company": "Ratepay",
       "platform": "personio",
-      "status": "ok",
-      "jobs": 4
+      "status": "not-found",
+      "jobs": 0
     },
     {
       "company": "Smava",
@@ -2554,19 +2556,13 @@
       "jobs": 3
     },
     {
-      "company": "CVS Health",
-      "platform": "workday",
-      "status": "error: HTTP 429",
-      "jobs": 0
-    },
-    {
-      "company": "Palantir",
-      "platform": "lever",
+      "company": "orderbird",
+      "platform": "personio",
       "status": "ok",
-      "jobs": 302
+      "jobs": 4
     },
     {
-      "company": "Intel",
+      "company": "Adobe",
       "platform": "workday",
       "status": "error: HTTP 429",
       "jobs": 0
@@ -2574,11 +2570,11 @@
     {
       "company": "Autodesk",
       "platform": "workday",
-      "status": "error: HTTP 429",
-      "jobs": 0
+      "status": "ok",
+      "jobs": 6
     },
     {
-      "company": "Adobe",
+      "company": "Target",
       "platform": "workday",
       "status": "error: HTTP 429",
       "jobs": 0
@@ -2592,11 +2588,11 @@
     {
       "company": "Vanguard",
       "platform": "workday",
-      "status": "error: HTTP 429",
-      "jobs": 0
+      "status": "ok",
+      "jobs": 337
     },
     {
-      "company": "Nvidia",
+      "company": "Intel",
       "platform": "workday",
       "status": "error: HTTP 429",
       "jobs": 0
@@ -2608,7 +2604,13 @@
       "jobs": 0
     },
     {
-      "company": "Target",
+      "company": "Nvidia",
+      "platform": "workday",
+      "status": "error: HTTP 429",
+      "jobs": 0
+    },
+    {
+      "company": "CVS Health",
       "platform": "workday",
       "status": "error: HTTP 429",
       "jobs": 0
